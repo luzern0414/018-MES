@@ -1,0 +1,88 @@
+[
+  {
+    "name": "three",
+    "version": "0.187.0",
+    "source": "https://github.com/mrdoob/three.js",
+    "registry_integrity": "sha512-Qiu7R+Cmh8CstZsY1uJOSWnVlfo7ZtNLV7mF8Jltk3LB3AtDu9cRZlcnRKkAk8Y4z6KKw35z7Y7Urd7jWY8etA==",
+    "usage": "场景渲染、OrbitControls、RoundedBoxGeometry、RoomEnvironment",
+    "license": "MIT",
+    "license_files": [
+      "licenses/three.LICENSE.txt"
+    ],
+    "files": {
+      "licenses/three.LICENSE.txt": "8b378ebe60e2fe500158cb0ac71cb5e8b7d92953c2abcc63a0eb90499653b5bc"
+    }
+  },
+  {
+    "name": "vue",
+    "version": "3.5.45",
+    "source": "https://github.com/vuejs/core",
+    "registry_integrity": "sha512-3cvsib8m9c0vB24+MDKsgcW4+Da4xaBl9Z/5Tbm2pmSIsRPxcil4cdXjXlVsmJ2g64XJo5h+IRd7rsdGT9pZaw==",
+    "usage": "界面框架",
+    "license": "MIT",
+    "license_files": [
+      "licenses/vue.LICENSE.txt"
+    ],
+    "files": {
+      "licenses/vue.LICENSE.txt": "1bb85cc9b13b81ef41c81c51866172fc345e0503c86726a6755b796590b70175"
+    }
+  },
+  {
+    "name": "pinia",
+    "version": "4.1.0",
+    "source": "https://github.com/vuejs/pinia",
+    "registry_integrity": "sha512-+5/HMuVjYQfKlCD5xQ7zfXn1xUzYFEa7pd0DQK5SaMfZCaFRTHlaH/c02N1FoGOdlzSiwf5EOPgJx//1QDw6gw==",
+    "usage": "状态管理",
+    "license": "MIT",
+    "license_files": [
+      "licenses/pinia.LICENSE.txt"
+    ],
+    "files": {
+      "licenses/pinia.LICENSE.txt": "91a2845c4db44e7497b514b98634a674c737986ad0db81599307cf733bf850b2"
+    }
+  },
+  {
+    "name": "echarts",
+    "version": "6.1.0",
+    "source": "https://github.com/apache/echarts",
+    "registry_integrity": "sha512-q0yaFPggC9FUdsWH4blavRWFmxdrIodbkoKNAjJudAI6CA9gNPxHtV2RcZNEepZVlk4yvBYkOkbk6HIVpIyHZA==",
+    "usage": "折线、条形、环形图（SVG 渲染器）、工厂大屏与报表图表",
+    "license": "Apache-2.0",
+    "license_files": [
+      "licenses/echarts.LICENSE.txt",
+      "licenses/echarts.NOTICE.txt"
+    ],
+    "files": {
+      "licenses/echarts.LICENSE.txt": "634293835b43a6dd2094fa39182a3d9a6b9ca43b7fdb9ac354e8037af2a3093a",
+      "licenses/echarts.NOTICE.txt": "d491d358344f842685c1b1585970999db65fe30ecf7ef3867af8814f4016c016"
+    }
+  },
+  {
+    "name": "element-plus",
+    "version": "2.14.8",
+    "source": "https://github.com/element-plus/element-plus",
+    "registry_integrity": "sha512-Z4Br45W9b8vWKvVHSTvbS6rRKmsLjmHCPXICJR6osl35+i+S2LCBs4NN8apLBkQiUh0pzS9labK5eCS7yzDhWw==",
+    "usage": "分段切换、下拉选择、悬浮提示、表单与选择控件、中文语言包",
+    "license": "MIT",
+    "license_files": [
+      "licenses/element-plus.LICENSE.txt"
+    ],
+    "files": {
+      "licenses/element-plus.LICENSE.txt": "0790118bb4d66681db1d63181f72ef68e632d632f6db0373ef87cf328561af27"
+    }
+  },
+  {
+    "name": "vue-router",
+    "version": "5.5.0",
+    "source": "https://github.com/vuejs/router",
+    "registry_integrity": "sha512-nYhG+YzLcrO5Z7KbH1H/xvBeBzhCWhQG0z5DYNLuaJULhavZBmEgoQ5xVHGxwe65c5hnJQHZpBxWdQhnOBzHmw==",
+    "usage": "哈希路由与页面切换",
+    "license": "MIT",
+    "license_files": [
+      "licenses/vue-router.LICENSE.txt"
+    ],
+    "files": {
+      "licenses/vue-router.LICENSE.txt": "91a2845c4db44e7497b514b98634a674c737986ad0db81599307cf733bf850b2"
+    }
+  }
+]

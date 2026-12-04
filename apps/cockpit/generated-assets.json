@@ -1,0 +1,1593 @@
+{
+  "schema": "luz-generated-assets/v1",
+  "generator": "D:/Codes/Imagegen/src/imagegen.py（本地 Imagegen）",
+  "session_root": "D:/Codes/skill输出/Luz-Design/046-数字孪生驾驶舱/raw/02-visual",
+  "note": "原图、提示词、回执和处理脚本保存在会话 raw/02-visual；此处登记应用内 32 个图标和 48 个导航图标的字节哈希与来源图页",
+  "sheets": [
+    {
+      "id": "solid-icons",
+      "role": "icon-sheet",
+      "prompt": "prompts/01-solid-icons.txt",
+      "prompt_sha256": "7363441a13c151ad90e6e57fb625ca85673f7919800c6f23735f395266566bb9",
+      "original": "generated/solid-icons/20261111_142851_afabea6a_1.png",
+      "original_sha256": "e857a0ce672eaaf93b9bb0d17b725cc02a8ff4766443b379240b2f88d8bde74b",
+      "receipt": "generated/solid-icons/20261111_142851_afabea6a.json",
+      "receipt_sha256": "ed7295e3fb279c4125869fc8d8419e0c601e896a807633d2cba6f9a1c14d3ebc",
+      "invocation": "generated/solid-icons/invocation.json",
+      "invocation_sha256": "8f5712e1a3cf141758ed4a2a2530b59150c8e1843c8d1221bb8a5d41b5acc36e",
+      "review": "passed"
+    },
+    {
+      "id": "line-icons",
+      "role": "icon-sheet",
+      "prompt": "prompts/02-line-icons.txt",
+      "prompt_sha256": "e6cad089befab195488ef0379c9d6bdcc8a47e33da1eb54ee7cf8b36e3e949fd",
+      "original": "generated/line-icons/20261111_142957_cb8ba27a_1.png",
+      "original_sha256": "ee0df653a19bb8ef9917e7a49bf887829b6a5dfe4ccf73595603858ead416355",
+      "receipt": "generated/line-icons/20261111_142957_cb8ba27a.json",
+      "receipt_sha256": "aeaba7c3c7850d99245c1f966937cd8a12b7583bf63d0641c2db26c4f1d11410",
+      "invocation": "generated/line-icons/invocation.json",
+      "invocation_sha256": "995fb165f1617ab57d40b2d5e346ee4016ccf983e7bcc01873a2ddcaaa20db31",
+      "review": "passed"
+    },
+    {
+      "id": "solid-icons-r2",
+      "role": "icon-sheet",
+      "prompt": "prompts/01b-solid-icons-redo.txt",
+      "prompt_sha256": "2f62cd2b56158e5e02bf405cee943b3f9f0c4c9cacb8a764e5ef3beec016f3ba",
+      "original": "generated/solid-icons-r2/20261111_143448_b6969123_1.png",
+      "original_sha256": "e0cdfa1a49aee299a0edde12273173819b16462d62f4df754a00d661bc7cbf59",
+      "receipt": "generated/solid-icons-r2/20261111_143448_b6969123.json",
+      "receipt_sha256": "9e2250db469d12f79eefb2eab0d344d41f64b8ca5bea7caed5e7a988fdf0018b",
+      "invocation": "generated/solid-icons-r2/invocation.json",
+      "invocation_sha256": "397ea8cff0f5fc4eefa636fd2927eb43ee6f0339043bdbd30382b70248c0790f",
+      "review": "passed"
+    },
+    {
+      "id": "line-icons-r2",
+      "role": "icon-sheet",
+      "prompt": "prompts/02b-line-icons-redo.txt",
+      "prompt_sha256": "7baa0498aaebfbb0f9cba06349ba74b58475955db40c282ce221c7e5e63915a4",
+      "original": "generated/line-icons-r2/20261111_143523_56ec2472_1.png",
+      "original_sha256": "3acd4d1f858a569408bc9d29c25822eae1a3f7c4b2c0655f4f3fe2f8bd8ebde8",
+      "receipt": "generated/line-icons-r2/20261111_143523_56ec2472.json",
+      "receipt_sha256": "1bb3f7afff06955ca1d26d0d7918fc7b8dbe2a30b0f4b3d71a3487445025924d",
+      "invocation": "generated/line-icons-r2/invocation.json",
+      "invocation_sha256": "1090ccc6c16d1e50fb9e9b46acc00359b1a9fa712fdf88d2d7dd27911c9456bf",
+      "review": "passed"
+    },
+    {
+      "id": "nav-icons-a",
+      "role": "icon-sheet",
+      "prompt": "prompts/10-nav-a.txt",
+      "prompt_sha256": "74c16b74cbf72836fe994d591c6f944fa41be829a67d016a986317684b86ac34",
+      "original": "generated/nav-icons-a/20261111_160355_9d5e1d03_1.png",
+      "original_sha256": "fbbdcb2037c99e2c63c28a07d919ea6343717eee79340379c47b517a249f3a11",
+      "receipt": "generated/nav-icons-a/20261111_160355_9d5e1d03.json",
+      "receipt_sha256": "6753f6e88d969244699e016c1ebf07615454d48f5dc489f478c8579e141831f4",
+      "invocation": "generated/nav-icons-a/invocation.json",
+      "invocation_sha256": "a46b845ceeb6eef838fbe42da400d39cd3b3130d7f1707294ee0734ee5c4d963",
+      "review": "passed"
+    },
+    {
+      "id": "nav-icons-b",
+      "role": "icon-sheet",
+      "prompt": "prompts/10-nav-b.txt",
+      "prompt_sha256": "da6df16151a5b0a2ca5518f8630ae05f653cea95301820e3f509070383e28305",
+      "original": "generated/nav-icons-b/20261111_160442_d6c4f9e0_1.png",
+      "original_sha256": "dc5f9705b2bdc6e127e41de1783b8780b5367c1a0f7a9feaedae7068d508f0c7",
+      "receipt": "generated/nav-icons-b/20261111_160442_d6c4f9e0.json",
+      "receipt_sha256": "25a9f1eef36124b828199be56ba941604a95155347e3001493e26704203d42ef",
+      "invocation": "generated/nav-icons-b/invocation.json",
+      "invocation_sha256": "51dee4b21b440822712e558a8049544bcccbf1616b5a89d890cbb62d69437aa1",
+      "review": "passed"
+    },
+    {
+      "id": "nav-icons-c",
+      "role": "icon-sheet",
+      "prompt": "prompts/10-nav-c.txt",
+      "prompt_sha256": "03fa8e3fd5e222e70ad9a8849539f7a857834c8e86ec4f928e1fa21d25476d2a",
+      "original": "generated/nav-icons-c/20261111_160527_b695e1e4_1.png",
+      "original_sha256": "5ab90c49e58d41fd58342fce2fdf581dae1c65dfb5908369dcf9091ee60759bf",
+      "receipt": "generated/nav-icons-c/20261111_160527_b695e1e4.json",
+      "receipt_sha256": "ae01f886a5fec2196059f8f4829cfc72fec0464608deaf87af6eb3ccf59ad2ce",
+      "invocation": "generated/nav-icons-c/invocation.json",
+      "invocation_sha256": "d442951833300cb7067533b6aa836d6db08cad8c3893c72b1528c48172a8815b",
+      "review": "passed"
+    },
+    {
+      "id": "nav-icons-a-r2",
+      "role": "icon-sheet",
+      "prompt": "prompts/10-nav-a-r2.txt",
+      "prompt_sha256": "6764ab77047f75872ee970012a8dffe6c602f3a19089a8042fe7b7dd21362b90",
+      "original": "generated/nav-icons-a-r2/20261111_161045_0f91e77c_1.png",
+      "original_sha256": "6e9322539ab253ce784a2c241abb4d5f9853bf7a8716803b75a80a41d35e5ff8",
+      "receipt": "generated/nav-icons-a-r2/20261111_161045_0f91e77c.json",
+      "receipt_sha256": "94f4c50bdabd31ce9681ff97f4d1aee574f639e0159e91c3ce487a352b608ab1",
+      "invocation": "generated/nav-icons-a-r2/invocation.json",
+      "invocation_sha256": "c0e15bf3766b2d17fe2252a5ef947e92c7894f45ed80c58d449f8b87b29b9065",
+      "review": "passed"
+    },
+    {
+      "id": "nav-icons-b-r2",
+      "role": "icon-sheet",
+      "prompt": "prompts/10-nav-b-r2.txt",
+      "prompt_sha256": "93d25f7d964f10064c4b8f848d304212e90d455a5d6460d3fcf95dc0138ced29",
+      "original": "generated/nav-icons-b-r2/20261111_161118_15efb896_1.png",
+      "original_sha256": "beb5e3c0f4c088872c3236faf8b2fe2be667705aa900c59d05e16224432bd720",
+      "receipt": "generated/nav-icons-b-r2/20261111_161118_15efb896.json",
+      "receipt_sha256": "f3834f9a4bd29fc8887c04f6c0b64878c5beb6a4c6edaa83add83767d4601f3d",
+      "invocation": "generated/nav-icons-b-r2/invocation.json",
+      "invocation_sha256": "fe57800b783dd809e14973f5bd0e3924ef014ffa0b1679b731700323a76e33c2",
+      "review": "passed"
+    },
+    {
+      "id": "nav-icons-c-r2",
+      "role": "icon-sheet",
+      "prompt": "prompts/10-nav-c-r2.txt",
+      "prompt_sha256": "371d51b95c1920bcd8b6b4da52c91ff5b0c06643a7f01b3d03a5047db20d6c23",
+      "original": "generated/nav-icons-c-r2/20261111_161204_656f1f73_1.png",
+      "original_sha256": "5e0b730bed53364b9c861013a3e920b0560e19302ced8bb8aef6af331471ac80",
+      "receipt": "generated/nav-icons-c-r2/20261111_161204_656f1f73.json",
+      "receipt_sha256": "4a020de7b3d6b214114f3db3b0f8924abffacaf221cbce650c1e6a25e5bf93e7",
+      "invocation": "generated/nav-icons-c-r2/invocation.json",
+      "invocation_sha256": "871d5ff981661af3d43448ccb7d996ec0c2ae6fa4a48f49ec2f0ab12a79c9df9",
+      "review": "passed"
+    },
+    {
+      "id": "nav-icons-b-r3",
+      "role": "icon-sheet",
+      "prompt": "prompts/10-nav-b-r3.txt",
+      "prompt_sha256": "f48cdaa78ee544e3b9aa3a31e602ee2a6cb1301371fab4162d6d71298ac67486",
+      "original": "generated/nav-icons-b-r3/20261111_161619_e0f7018e_1.png",
+      "original_sha256": "400d379bc6f08240779498a21a9f01f43f58811db67474c1682392242fee49a9",
+      "receipt": "generated/nav-icons-b-r3/20261111_161619_e0f7018e.json",
+      "receipt_sha256": "25c3950eeeaae77f47e7689240a82523ef782cfdf6d9f35b32c86145687c33ee",
+      "invocation": "generated/nav-icons-b-r3/invocation.json",
+      "invocation_sha256": "b779a9900a46f7faa01ff2afe80cddb9547416d19fe328248fce01572ac8fe06",
+      "review": "passed"
+    }
+  ],
+  "icons": [
+    {
+      "path": "src/assets/icons/solid/status-run.webp",
+      "label": "运行状态",
+      "sha256": "846501a2085fd9d099d32779e0dbc61b25579900cb206a39608990ff9974f653",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/health.webp",
+      "label": "健康度",
+      "sha256": "60716bac9e699a990434beb98e03af74c36919b23fe784b55313d9e3db8d8495",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/solid/spindle-temp.webp",
+      "label": "主轴温度",
+      "sha256": "af0c9c00ef73536599fca682e236ad8c8a495315163b084013792eb1039966aa",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/solid/load.webp",
+      "label": "负载",
+      "sha256": "8346568e785f0a9f2a9d276a5978ca036d6787d2cc90392cb3149ab08ef8567a",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/solid/vibration.webp",
+      "label": "振动",
+      "sha256": "db377ab2faa5a52b9f83b762876a55831665ae34dbd570524e4d3182a4001b35",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/solid/oil-temp.webp",
+      "label": "油温",
+      "sha256": "938363e2826176486a107555f3f6cc0783fe7ef770c0b93bbaed317dc03c3476",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/solid/work-order.webp",
+      "label": "在制工单",
+      "sha256": "b799f7604ca584bb583fe18a6b719eb5dcd8e2726c21442dee528a297dd714da",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/inspect.webp",
+      "label": "待检验",
+      "sha256": "54a17d28508bbe5b66d3ff474030851eb4793fe665d192265213e4732cc32178",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/alert.webp",
+      "label": "异常",
+      "sha256": "9660e5d16c1d681323c0ffd73a58cd7b440ec8f862cc6f7a8fc4b8a82d284db2",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/energy.webp",
+      "label": "能耗",
+      "sha256": "4b0ec4c82d750caaabe2f84673d92cfea78b082699a9526134c81efc11835586",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/agv.webp",
+      "label": "搬运车",
+      "sha256": "a1a8e9a13b0fcce5fa8ae2842fe1ed50b2b4df8e4e5e5875d51c4ff8f7b0f019",
+      "source_sheet": "solid-icons-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          0,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/storage.webp",
+      "label": "仓储",
+      "sha256": "dbf7192f5ac866ead693fe5deae82545eb824c9c3e5006f67372cdf583e38d53",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/station.webp",
+      "label": "工位",
+      "sha256": "2cb913b4f50156eb214e14a725bf8599ceaf2f31ddf70ed07f77f17bca4f64cb",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/gateway.webp",
+      "label": "采集网关",
+      "sha256": "4fc3699d7088c8abb0fb70386c53f7056345175c316d31ef5af62c2f041c1f50",
+      "source_sheet": "solid-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/solid/process.webp",
+      "label": "工序",
+      "sha256": "fbaf898b0da8d07868022e62abe2d75f2178955a5ed44758976737e2bd50c436",
+      "source_sheet": "solid-icons-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          2,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/solid/sensor.webp",
+      "label": "传感器",
+      "sha256": "b28987cbd0693ddf8e83d81c871ee145b9c5f0b055216efc302f2675ace23096",
+      "source_sheet": "solid-icons-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          1,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/reset-view.webp",
+      "label": "重置视角",
+      "sha256": "51d8244d35d07c02bc348679cc192592e73ccbe45bbecf2fa235f11faea59ea9",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/fullscreen.webp",
+      "label": "全屏",
+      "sha256": "b009a63981b33fd568a42428aea3a469de5ca7ea868782dffada095f1ed5f620",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/exit-fullscreen.webp",
+      "label": "退出全屏",
+      "sha256": "5f91f86b067496ea37b43cc25b54a88262eca091f223432eae2ec413fc9e1161",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/cruise-play.webp",
+      "label": "巡航",
+      "sha256": "e48d34ff0fa72061930cfa4aa8a0ec17f3da58c70842abcacd02669422326c0f",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/cruise-pause.webp",
+      "label": "暂停",
+      "sha256": "e009c9d6b8e401d1e8808a38636e0cf54a5738cbc7c43057fa38733b2ef6ed09",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/zoom-in.webp",
+      "label": "放大",
+      "sha256": "48d1207026904b2d484acdb98900a574c2236fd6528674cf23496afffa4ad736",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/zoom-out.webp",
+      "label": "缩小",
+      "sha256": "4e129c82438766bb7f67f0471c1fc621ce239dccd68e108463b6fc3a7166d04d",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/line/layers.webp",
+      "label": "图层",
+      "sha256": "5820dc0ce57fec3ecc473f1a9dec49351c9da88c15c13eff6d4f17cdbb902bf6",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/close.webp",
+      "label": "关闭",
+      "sha256": "99034f1c77e11008bd41700fed5e4e8d071f9e05f70186c2d3027966b5670e45",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/chevron-down.webp",
+      "label": "展开",
+      "sha256": "9bc0a017a99baff51b6a095dcf69ff5bf23b2a5055af9778f4d281770e89f97e",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/chevron-up.webp",
+      "label": "收起",
+      "sha256": "8f0e65674cf19225e8edf2af86a1137aed9933da39621cbcea48ef3b1dbed37d",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/refresh.webp",
+      "label": "刷新",
+      "sha256": "d3bf627a5521102752fa1136270e921a8cb6a40de577d846c824e70eed893393",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/top-view.webp",
+      "label": "俯视",
+      "sha256": "73bd0e5a1a6ac5d8696a56af2dd1ed0fe9ed21e36e9379f2f4f995de2cc991f9",
+      "source_sheet": "line-icons-r2",
+      "cell": {
+        "grid": [
+          2,
+          2
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/filter.webp",
+      "label": "筛选",
+      "sha256": "23061c91280fa46fed7798aa6969b9419374b9c2b2f97a5551d9dc7a0dfc297a",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/more.webp",
+      "label": "更多",
+      "sha256": "e6e367ec1f484ebc4b88bb4c6e9faca41e4f377963530e674545130c1ef081f9",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/line/locate.webp",
+      "label": "定位",
+      "sha256": "963b9f682de5059411dc04fb0d59421bfcfefda88506109f2caab853750307b0",
+      "source_sheet": "line-icons",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": false
+    },
+    {
+      "path": "src/assets/icons/nav/home.webp",
+      "label": "工作台",
+      "sha256": "34e9ceef2bd48f1ac9d9f3ecfe5ad42a538f68bc79eb42b03c1d5297caaf73e9",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/twin.webp",
+      "label": "数字孪生",
+      "sha256": "7e9fcf9c5e1bf4bbf23bb37427c7b6361941e338aec8bb33ca9f8a9cbc78d8d2",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/screen.webp",
+      "label": "工厂大屏",
+      "sha256": "9856ef18995b4a9d6ae761c8cfe6b9c460c9d69e0ff848a16e31320e63e4ac77",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/production.webp",
+      "label": "生产管理",
+      "sha256": "1159cc2c5119b31f38f04aec92bd63dd34677f4a91303e0484d04a9e9aaaf333",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/quality.webp",
+      "label": "质量管理",
+      "sha256": "4a3fc433f15cb1d2a640ca670864a5fa9a4bf9a2ce5cc5c1fe0e5acaec720c3a",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/stock.webp",
+      "label": "库存管理",
+      "sha256": "178eb35ae6cb940e742a7aa53e3992f8757d6faa73d76b0649c0857bb5710c24",
+      "source_sheet": "nav-icons-a-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/outsource.webp",
+      "label": "委外管理",
+      "sha256": "61a275ae15df4c2e53126829d518da45d236fa8ae01a459d098e35956a58de02",
+      "source_sheet": "nav-icons-c-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/equipment.webp",
+      "label": "设备管理",
+      "sha256": "ab895352bfdfbf2df14498a9b24876a7e40785bfd3f13d46e5326934a6c7bf71",
+      "source_sheet": "nav-icons-a-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          1,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/performance.webp",
+      "label": "绩效工资",
+      "sha256": "1c8d159f860a0956b409e1a8da1a6eec700bb93b80d014f5f4198393ecd7c926",
+      "source_sheet": "nav-icons-a-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          2,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/analysis.webp",
+      "label": "报表分析",
+      "sha256": "3747dbdb9179c11b690cd6ae8a6842cfd7f326590a253c442f0ad81fda808e14",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/lean.webp",
+      "label": "精益生产",
+      "sha256": "52092244a9b14ceb06c1552d5a0ddbec8b49ec624e974584c7f0e15a20b5f9fb",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/aftersale.webp",
+      "label": "售后服务",
+      "sha256": "5c2eb050f42e7898628d0ef27714a31f879d3b511f8dd75f39c2849a34600234",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/basic.webp",
+      "label": "基础数据",
+      "sha256": "b300f099e42f3e5db5e2d48d119bb1a344bcdd8e4c568ba27fc4d2655bb51ad9",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/system.webp",
+      "label": "系统配置",
+      "sha256": "bde6d7b8923edf37bf659186a96c1d770ec9b004468c1e71adce57dc8fcc964e",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/trace.webp",
+      "label": "单机追溯",
+      "sha256": "135aa7ca10c49bdb35514da49c2fe76ff36b47c5ff940bcfac6ed5c77d813ea1",
+      "source_sheet": "nav-icons-a",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/plan.webp",
+      "label": "排产计划",
+      "sha256": "3a0c49faccb01cd12764f0257ea22f824e308579d340a0a2a004e9d178debb6a",
+      "source_sheet": "nav-icons-c-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          1,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/order.webp",
+      "label": "工单",
+      "sha256": "c475e1636ad7ec454a9e23a811f81b1295125403a890b54c87c424f5b2ba28cc",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/task.webp",
+      "label": "任务",
+      "sha256": "884792272cc0959729c625630a32261274e24fd94a2b3fb2b80c4dd620ae6136",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/report-work.webp",
+      "label": "报工",
+      "sha256": "16a3d9dec68970237bfcdc9127f8097e0c77a5b6b75de4a5dc28d2415f917d62",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/bom.webp",
+      "label": "用料清单",
+      "sha256": "82e8cf7b03af6734d01a8525bae1303f045d3da262197d36b8dfea02f441acaf",
+      "source_sheet": "nav-icons-b-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          0,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/mrp.webp",
+      "label": "物料需求分析",
+      "sha256": "046cf58127b7382b8e62e44f186d03bd64a71ed20211965780b7574b4ea3e69f",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/inspect.webp",
+      "label": "工序质检",
+      "sha256": "83a3571a7d31ccedaed04f47b2eddd44005d8f0a8b2cc2f5bd244d152ff34883",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/exception.webp",
+      "label": "异常处理",
+      "sha256": "9ce43e01dd20602c62f3761d08736e5ea7d1bb8e8681f3fc07c97addcebf0366",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/defect.webp",
+      "label": "不良品",
+      "sha256": "b00572eba514accf1ed6513840b62d304a399c51559bd8cc58f1dd8a4530f150",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/inbound.webp",
+      "label": "入库",
+      "sha256": "1b3af5fda5a9675bff5c4d9e3c76d9d178f7a4a0f6ab71dc60fcbaf2a5589aff",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/outbound.webp",
+      "label": "出库",
+      "sha256": "169d9d9ac9384a9ea38d59730925c322aa396a26f3acaf7025d0f5246672f1fd",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/balance.webp",
+      "label": "库存余额",
+      "sha256": "685d702aeda36df3c1e9f8c999f3d6bddd1cd0ce709000993ea9828726f9aed9",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/flow.webp",
+      "label": "进销存",
+      "sha256": "73708fc009f3a9e0ba19863eec5cbc5e9f5163c6e7880ea4b652ba85b1f2e20d",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/patrol.webp",
+      "label": "巡检维保",
+      "sha256": "3b726aa2305e138c83428f543629570afb2caf4b007297d4a9b0fdf190c264d4",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/repair.webp",
+      "label": "报修",
+      "sha256": "1a4ac7478e7866e218ea40428b798b37ae07897ce2a93cb02a81b216b2889a4b",
+      "source_sheet": "nav-icons-b",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/salary.webp",
+      "label": "工资核算",
+      "sha256": "5f61600d3ad624676bbdedfdb42ad42e7e48c8b36d9fc875360367896abe6425",
+      "source_sheet": "nav-icons-b-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          1,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/kanban.webp",
+      "label": "看板",
+      "sha256": "72e7e244719ff4ef524a3f058eb15b282dc58571156f3c32469534eb223e46a7",
+      "source_sheet": "nav-icons-b-r3",
+      "cell": {
+        "grid": [
+          2,
+          2
+        ],
+        "row_col": [
+          0,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/route.webp",
+      "label": "工艺路线",
+      "sha256": "d83efc2d4abab529cb74bc06de1904576c396941bdc927996293791cbc782ff0",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/template.webp",
+      "label": "检验模板",
+      "sha256": "966486d519adbb55a58d9a215fa8686337ef4e3aea10f45e941fcfeb1179e854",
+      "source_sheet": "nav-icons-c-r2",
+      "cell": {
+        "grid": [
+          3,
+          3
+        ],
+        "row_col": [
+          2,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/dept.webp",
+      "label": "部门",
+      "sha256": "e10017e44ae7b39863b36ada489a8dea86e988b00b87a4de077e5385d6ef227a",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/user.webp",
+      "label": "用户",
+      "sha256": "55e40ba6ffcfd57963f6004ed164f12526f57e3323945385f71565614703b8f7",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          0,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/factory.webp",
+      "label": "工厂",
+      "sha256": "b6809aa495adccc7fb95e7eab3de0d1ae544812f89b0b0cb977805ce0eb43153",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/log.webp",
+      "label": "操作日志",
+      "sha256": "cd5dc00c06b5d144ad960d57428a77a798aadf4d37b485a43076524613af1781",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/message.webp",
+      "label": "消息",
+      "sha256": "3a327f97ee2bae38d7a73eb62018ca5eb8bbef7cb579bb4b98f5aa10a7b151fa",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/search.webp",
+      "label": "搜索",
+      "sha256": "aa51165a1d3dc427238eabb5755caf84644c89745b49edd4e1cba66b76494469",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          1,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/collapse.webp",
+      "label": "折叠侧栏",
+      "sha256": "989b28abe73b0cec71c51c9f464fa065857b18d8afb93cb7976ee668359a16e3",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/expand.webp",
+      "label": "展开侧栏",
+      "sha256": "9767878ffa3a59fbf647efa51d594e72fb40b2dc1dea401b1e54228b2bf9a75e",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/create.webp",
+      "label": "创建",
+      "sha256": "acc3b6d5a2e84a49395be49f8c32206828663cc2d0adc7e110ae9231ad942686",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/export.webp",
+      "label": "导出",
+      "sha256": "720380b7c406d6f5971c0867f7ad60ffa46f4ad84a7d3be9d136e8e8cece1858",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          2,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/import.webp",
+      "label": "导入",
+      "sha256": "9fd60c401fca5c62740ec04eacec5813825d7ff5e79f76de044c3f71fdfe3384",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          0
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/field.webp",
+      "label": "字段配置",
+      "sha256": "c32823824afc85a78316d1e8d3bd4b2b1ea225fbc12e47df5dfd67a43950c65c",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          1
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/customer.webp",
+      "label": "客户",
+      "sha256": "7348f1174519c8ece1962458fa0452e9bfe27c2aab47aa0e7917716bcd846e79",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          2
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    },
+    {
+      "path": "src/assets/icons/nav/refresh.webp",
+      "label": "刷新",
+      "sha256": "2d57314609d3a0c6599abfe6e61c0b02d55b4416a2531bfb7fd353524f7d3f1e",
+      "source_sheet": "nav-icons-c",
+      "cell": {
+        "grid": [
+          4,
+          4
+        ],
+        "row_col": [
+          3,
+          3
+        ]
+      },
+      "review": "passed",
+      "loaded_by_ui": true
+    }
+  ]
+}
